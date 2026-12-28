@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101724">
+  <meta name="description" content="돌고 돌아, 너에게로 — 一段關於相遇、節奏與心意共鳴的音樂旅程。">
+  <title>돌고 돌아, 너에게로 · 音樂影像誌</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>夜光音軌 <small>NIGHT TRACKS</small></span></a>
+    <nav aria-label="主要導覽"><a href="#home" class="nav-link active">作品首頁</a><a href="#story" class="nav-link">歌曲故事</a><a href="#notes" class="nav-link">歌詞片段</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="song-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span> MUSIC VIDEO <span class="dot"></span> 01 / 01</div>
+        <h1 id="song-title" lang="ko">돌고 돌아,<br>너에게로</h1>
+        <p class="translation">兜兜轉轉，走向你</p>
+        <p class="intro">當心跳與節拍重疊，連夜晚都開始發光。跟著俏皮的爵士嘻哈節奏，踏上一段屬於彼此的相遇旅程。</p>
+        <div class="actions">
+          <button class="primary" id="hero-play"><span class="play-icon" aria-hidden="true">▶</span><span class="play-label">播放歌曲</span></button>
+          <a class="secondary" href="#story">探索歌曲故事 <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="tags"><span>Jazz Hop</span><span>韓文歌曲</span><span>相遇 · 共鳴</span></div>
+      </div>
+      <div class="art-wrap">
+        <button class="cover-button" id="open-cover" aria-label="放大查看專輯封面"><img src="雨夜十字路口的回望.png" alt="夕照與藍色夜空下，背著肩包的人站在濕潤的城市路口"><span class="expand" aria-hidden="true">↗</span></button>
+        <div class="art-caption"><span>01 — COVER ART</span><span>雨夜十字路口的回望</span></div>
+      </div>
+    </section>
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="section-heading"><span class="eyebrow"><span class="line"></span> THE STORY</span><h2 id="story-title">歌曲故事</h2></div>
+      <div class="story-card"><p class="story-lead">「兜兜轉轉，終於走向你。」</p><p>把今晚交給音樂，把下一步留給我們。從銀色紙頁上的小路，到城市交會的路口，旋律帶著兩顆心循著節奏靠近。那些曾經藏起的夢，也在相遇時重新亮起。</p><div class="story-tags"><span>心意</span><span>夜色</span><span>律動</span></div></div>
+    </section>
+    <section class="notes-section" id="notes" aria-labelledby="notes-title">
+      <div class="section-heading"><span class="eyebrow"><span class="line"></span> LYRIC NOTES</span><h2 id="notes-title">歌詞片段</h2></div>
+      <div class="lyric-card"><div class="lyric-tabs" role="tablist" aria-label="選擇歌詞段落"><button role="tab" id="tab-0" aria-controls="lyric-panel" aria-selected="true" tabindex="0">主歌</button><button role="tab" id="tab-1" aria-controls="lyric-panel" aria-selected="false" tabindex="-1">副歌</button><button role="tab" id="tab-2" aria-controls="lyric-panel" aria-selected="false" tabindex="-1">橋段</button></div><div id="lyric-panel" role="tabpanel" aria-labelledby="tab-0" tabindex="0"><p class="korean" lang="ko"></p><p class="lyric-translation"></p></div></div>
+    </section>
+  </main>
+  <footer>夜光音軌 <span>·</span> MUSIC VIDEO EXPERIENCE</footer>
+  <aside class="player" aria-label="音樂播放器">
+    <div class="player-track"><img src="雨夜十字路口的回望.png" alt=""><div><strong lang="ko">돌고 돌아, 너에게로</strong><small id="status">準備播放</small></div></div>
+    <div class="player-main"><div class="transport"><button id="repeat" class="icon-button" aria-label="循環播放" aria-pressed="false" title="循環播放">↻</button><button id="toggle" class="round-play" aria-label="播放歌曲">▶</button></div><div class="timeline"><time id="elapsed">0:00</time><input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度"><time id="duration">0:00</time></div></div>
+    <div class="volume"><button id="mute" class="icon-button" aria-label="靜音" title="靜音">◖))</button><input id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="音量"></div>
+    <audio id="audio" preload="metadata" src="돌고 돌아, 너에게로.mp3"></audio>
+  </aside>
+  <dialog id="cover-dialog"><button id="close-cover" aria-label="關閉封面">×</button><img src="雨夜十字路口的回望.png" alt="雨夜十字路口的回望，專輯封面"></dialog>
+</body>
+</html>
